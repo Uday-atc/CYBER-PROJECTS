@@ -1,0 +1,2 @@
+# This project uses Tkinter, which comes built into most Python installations.
+# No extra packages are required.

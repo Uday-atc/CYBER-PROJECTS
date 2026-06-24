@@ -1,0 +1,18 @@
+Security Log Analyzer Report
+==============================
+Generated on: 2026-06-22 00:34:52
+Log file: sample_log.txt
+
+Total log entries: 15
+Failed login attempts: 7
+Risk level: Medium
+
+Failed Login Entries
+--------------------
+1. 2026-06-22 09:02:14 WARNING Failed login for user bob from 192.168.1.20
+2. 2026-06-22 09:06:45 ERROR Authentication failed for user admin from 10.0.0.5
+3. 2026-06-22 09:09:33 WARNING Login failed for user guest from 172.16.0.12
+4. 2026-06-22 09:14:47 WARNING failed login for user test from 192.168.1.21
+5. 2026-06-22 09:18:19 ERROR authentication failed for user root from 10.0.0.8
+6. 2026-06-22 09:20:51 WARNING login failed for user admin from 10.0.0.9
+7. 2026-06-22 09:26:31 WARNING Failed login for user unknown from 203.0.113.4
